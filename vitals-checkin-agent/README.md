@@ -8,8 +8,8 @@ An AI agent for Primary Health Centres. It watches hypertensive and diabetic out
 **Output:** weekly trend summary · clinical alerts · Green/Amber/Red status · ready-to-send WhatsApp check-ins · urgent escalation to the duty doctor · missed-log reminder schedule.
 
 - 💻 **GitHub:** https://github.com/kl2300032426/vitals-checkin-agent
-- 🔗 **Live demo:** `<paste your Streamlit link here>`
-- 🎥 **Demo video:** `<add your YouTube unlisted link>`
+- 🔗 **Live demo:** https://vitals-checkin-agent-zeclayqvi5lhgbgzquzerd.streamlit.app/
+- 🎥 **Demo video:** https://youtu.be/VvBzk9Rq_3g
 
 ---
 
