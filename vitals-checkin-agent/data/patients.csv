@@ -1,0 +1,11 @@
+patient_id,name,age,sex,phone,language,conditions,sbp_target_max,dbp_target_max,fbg_target_min,fbg_target_max,pulse_min,pulse_max,checkin_frequency,asha_name,asha_phone,scenario
+P001,Lakshmi Devi,58,F,+919000000000,en,hypertension,140,90,80,130,60,100,daily,Kamala,+919100000000,stable -> GREEN
+P002,Ramesh Naidu,66,M,+919000000001,te,hypertension;diabetes,140,90,80,130,60,100,daily,Sujatha,+919100000001,BP creeping up all week -> AMBER
+P003,Savitri Bai,72,F,+919000000002,en,hypertension;ckd,130,80,80,130,60,100,daily,Rani,+919100000002,BP 186/122 today -> RED
+P004,Venkat Rao,49,M,+919000000003,te,diabetes,140,90,80,130,60,100,daily,Kamala,+919100000000,fasting sugar 52 today -> RED
+P005,Anjali Sharma,61,F,+919000000004,en,diabetes,140,90,80,130,60,100,daily,Sujatha,+919100000001,sugar rising all week -> AMBER
+P006,Suresh Kumar,70,M,+919000000005,te,hypertension;diabetes,140,90,80,130,60,100,daily,Rani,+919100000002,stopped logging 5 days ago -> AMBER + reminders
+P007,Padma Reddy,55,F,+919000000006,en,hypertension,140,90,80,130,60,100,daily,Kamala,+919100000000,typo 31/80 -> AMBER recheck (fail-safe)
+P008,Krishna Murthy,68,M,+919000000007,en,hypertension;heart_disease,140,90,80,130,60,100,daily,Sujatha,+919100000001,normal BP but chest pain -> RED
+P009,Fatima Begum,63,F,+919000000008,en,hypertension,140,90,80,130,60,100,weekly,Rani,+919100000002,"weekly logger, stable -> GREEN"
+P010,Gopal Yadav,77,M,+919000000009,te,hypertension;diabetes,150,90,90,150,60,100,daily,Kamala,+919100000000,always skips Sundays -> GREEN + nudge
